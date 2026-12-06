@@ -1,0 +1,12 @@
+[project]
+name = "sbi-test"
+version = "0.1.0"
+description = "Progressive Simulation-Based Inference (SBI) and Neural Posterior Estimation (NPE) learning project in PyTorch, Zuko, and sbi."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "sbi>=0.28.0",
+    "torch>=2.15.0",
+    "zuko>=1.6.0",
+]
